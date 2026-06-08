@@ -11,7 +11,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "tsx --watch app.js"
+    "dev": "tsx --watch app.js",
+    "sub": "node pub-sub/subscriber.js",
+    "pub": "node pub-sub/publisher.js"
   },
   "type": "module",
   "keywords": [],
